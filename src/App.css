@@ -1,0 +1,110 @@
+
+body {
+  background-color: rgb(101, 174, 127);
+  font-family: "Poppins", sans-serif;
+  color: whitesmoke;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+
+.search-box {
+  margin-bottom: 40px;
+}
+
+.search-box input {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  width: 200px;
+  margin-right: 10px;
+}
+
+.search-box button {
+  padding: 10px 15px;
+  border: none;
+  background-color: rgb(128, 128, 128);
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background-color:rgba(5, 119, 84, 0.674);
+}
+
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.weather-card {
+  background-color: #a7d7b4;
+  color: #333;
+  padding: 20px;
+  border-radius: 15px;
+  width: 160px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-btn {
+  color: rgb(106, 106, 109);
+}
+
+.delete-btn:hover {
+  color: red;
+}
+
+.no-city {
+  color:black ;
+  font-style: italic;
+}
+.error-message {
+  color: black;
+  font-weight: 300;
+}
+
+
+footer {
+  margin-top: 40px;
+  font-weight: bold;
+  background-color: whitesmoke;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  gap: 10px;
+  color: black;
+  position: absolute;
+  right: 100px;
+  bottom: auto;
+}
+
+
+.footer-logo {
+  height: 30px;
+  vertical-align: middle;
+}

@@ -1,0 +1,22 @@
+.card {
+  background-color:rgb(213, 221, 211);
+  border-radius: 15px;
+  padding: 20px;
+  width: 180px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 5px;
+}
+
+.card img {
+  width: 50px;
+}
